@@ -15,8 +15,8 @@ export const defaultLocation = {
 }
 
 export const sentryIds = {
-  stage: '7e5bb34f38f44a24b0ce818389e5e27d',
-  production: 'ff622e69999746ef9fa0b9e4ccb25b2c'
+  stage: '901e2901ffaab16f513d4a30a4751547',
+  production: 'd365d4a77448dff9c201ade07983bf6b'
 }
 
 export const gaIds = {
