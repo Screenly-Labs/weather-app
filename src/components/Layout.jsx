@@ -30,7 +30,7 @@ const Layout = (props) => html`<!DOCTYPE html>
            builds at runtime (weather icons, backgrounds). -->
       <script>window.__ASSET_V='${props.v}'</script>
       <script
-        src="https://js.sentry-cdn.com/${props.sentryId}.min.js"
+        src="https://sentry.srly.io/js-sdk-loader/${props.sentryId}.min.js"
         crossorigin="anonymous"
       ></script>
       <!-- Google tag (gtag.js). client_id is pinned to the Screenly device id by the kit
