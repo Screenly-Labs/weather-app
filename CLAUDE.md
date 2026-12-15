@@ -74,5 +74,5 @@ So don't trust `bun run dev` for anything visual, and never conclude a layout bu
 ## Conventions
 
 - **Biome** is the linter+formatter (config in `biome.json`): single quotes, no semicolons, no trailing commas, 2-space indent, 100-col width. `bun run lint` fails on warnings.
-- Tests use `bun:test` (`describe`/`it`/`expect`/`mock`). Worker tests stub the Cloudflare-only `__STATIC_CONTENT_MANIFEST` and `hono/cloudflare-workers` via `mock.module`, and stub the Cache API — see the setup block in `src/index.test.js`.
+- Tests use `bun:test` (`describe`/`it`/`expect`/`mock`). Worker tests stub the Cloudflare-only `__STATIC_CONTENT_MANIFEST` and `@hono/cloudflare-workers` via `mock.module`, and stub the Cache API — see the setup block in `src/index.test.js`.
 - No em-dashes in copy or comments (auto-memory `no-em-dashes.md`).
